@@ -1,0 +1,517 @@
+
+:root {
+    --brand-dark: #0f172a;
+    --brand-dark-secondary: #1e293b;
+    --brand-light: #f8fafc;
+    --brand-gray: #94a3b8;
+    --brand-accent: #22d3ee;
+    --brand-accent-hover: #67e8f9;
+    --font-sans: 'Inter', sans-serif;
+}
+
+/* Reseteo básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--brand-dark);
+    color: var(--brand-light);
+    line-height: 1.6;
+    /* Evita que el contenido salte al usar el sticky-header */
+    padding-top: 80px; 
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3, h4 {
+    color: white;
+    margin-bottom: 0.75em;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+h1 { font-size: 3.5rem; font-weight: 900; }
+h2 { font-size: 2.5rem; }
+h3 { font-size: 1.75rem; }
+h4 { font-size: 1.25rem; }
+
+p {
+    color: var(--brand-gray);
+    margin-bottom: 1.25rem;
+    font-size: 1.1rem;
+}
+
+a {
+    color: var(--brand-accent);
+    text-decoration: none;
+}
+
+.text-accent {
+    color: var(--brand-accent);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.75rem;
+    border-radius: 9999px; /* Píldora */
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--brand-accent);
+    color: var(--brand-dark);
+    box-shadow: 0 4px 20px rgba(34, 211, 238, 0.3);
+}
+
+.btn-primary:hover {
+    background-color: var(--brand-accent-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(34, 211, 238, 0.4);
+}
+
+/* --- ENCABEZADO Y NAVEGACIÓN --- */
+.main-header {
+    position: fixed; /* Sticky header */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background-color: rgba(15, 23, 42, 0.8); /* --brand-dark con transparencia */
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(100, 116, 139, 0.5); /* Gris transparente */
+    height: 80px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.logo {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+
+.logo-accent {
+    color: var(--brand-accent);
+}
+
+.nav-desktop {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem; /* Espacio entre enlaces */
+}
+
+.nav-link {
+    font-size: 1rem;
+    font-weight: 500;
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 0.25rem;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--brand-accent-hover);
+    border-bottom-color: var(--brand-accent-hover);
+}
+
+.nav-link-active {
+    color: var(--brand-accent);
+    border-bottom-color: var(--brand-accent);
+}
+
+/* Menú Móvil */
+.nav-mobile-button {
+    display: none; /* Oculto en escritorio */
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2.25rem;
+    cursor: pointer;
+}
+
+.nav-mobile-menu {
+    display: none; /* Oculto por defecto */
+    position: absolute;
+    top: 80px; /* Debajo del header */
+    left: 0;
+    width: 100%;
+    background-color: var(--brand-dark-secondary);
+}
+
+/* Clase 'show' que se añade con JavaScript */
+.nav-mobile-menu.show {
+    display: block;
+}
+
+.nav-mobile-link {
+    display: block;
+    text-align: center;
+    padding: 1rem;
+    color: white;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(100, 116, 139, 0.3);
+}
+
+.nav-mobile-link:hover {
+    background-color: var(--brand-accent);
+    color: var(--brand-dark);
+}
+
+/* --- SECCIÓN HÉROE --- */
+.hero {
+    padding: 6rem 0;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    color: var(--brand-gray);
+    margin-bottom: 2rem;
+}
+
+.btn-hero {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+}
+
+.about-section {
+    padding: 5rem 0;
+    background-color: rgba(30, 41, 59, 0.5); /* --brand-dark-secondary con opacidad */
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.about-image {
+    flex: 1;
+    max-width: 400px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 50%; /* Círculo */
+    border: 4px solid rgba(34, 211, 238, 0.5); /* Borde de acento */
+    box-shadow: 0 10px 40px rgba(34, 211, 238, 0.2);
+}
+
+.about-content {
+    flex: 2;
+}
+
+.about-content h3 {
+    margin-bottom: 1rem;
+}
+
+.link-arrow {
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.link-arrow:hover {
+    color: var(--brand-accent-hover);
+}
+
+.portfolio-section {
+    padding: 5rem 0;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.project-card {
+    background-color: var(--brand-dark-secondary);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(34, 211, 238, 0.3);
+}
+
+/* Imagen ajustada al mismo tamaño en todas las tarjetas */
+.project-card-img {
+    width: 100%;
+    height: 220px; /* Puedes ajustar el alto a tu gusto (200–250px funciona bien) */
+    object-fit: cover; /* Corta y centra la imagen sin deformarla */
+    object-position: center;
+    display: block;
+}
+
+/* Cuerpo del contenido de la card */
+.project-card-body {
+    flex-grow: 1;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.project-card-body h3 {
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.project-card-role {
+    display: block;
+    color: var(--brand-accent);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.75rem;
+}
+
+.project-card-body p {
+    color: var(--brand-gray);
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.main-footer {
+    padding-top: 4rem;
+    padding-bottom: 3rem;
+    background-color: #0c1222; /* Un poco más oscuro */
+    border-top: 1px solid rgba(100, 116, 139, 0.5);
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Para que se apile en móviles */
+    gap: 2rem;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px; /* Ancho mínimo antes de apilarse */
+}
+
+.logo-footer {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    display: inline-block;
+}
+
+.footer-copyright {
+    color: var(--brand-gray);
+    font-size: 0.9rem;
+}
+
+.footer-col h4 {
+    color: white;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+    color: var(--brand-gray);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--brand-accent);
+}
+
+.footer-socials {
+    display: flex;
+    gap: 1.25rem;
+}
+
+.footer-socials a {
+    color: var(--brand-gray);
+    font-size: 2rem;
+    transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: var(--brand-accent);
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 70px;
+    }
+
+    .main-header {
+        height: 70px;
+    }
+    
+    .nav-desktop {
+        display: none; /* Oculta nav de escritorio */
+    }
+
+    .nav-mobile-button {
+        display: block; /* Muestra botón hamburguesa */
+    }
+
+    .nav-mobile-menu {
+        top: 70px;
+    }
+
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+
+    .hero { padding: 4rem 0; }
+
+    .about-container {
+        flex-direction: column; /* Apila imagen y texto */
+        text-align: center;
+    }
+
+    .about-image {
+        max-width: 250px; /* Imagen más pequeña en móvil */
+    }
+
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 columnas en tablet */
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-socials {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .portfolio-grid {
+        grid-template-columns: 1fr; /* 1 columna en teléfono */
+    }
+}
+
+/* --- SECCIÓN BLOG --- */
+.blog-section {
+    padding: 5rem 0;
+    background-color: rgba(30, 41, 59, 0.5); /* Similar a about-section */
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+/* Blog Card */
+.blog-card {
+    background-color: var(--brand-dark-secondary);
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--brand-light);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 25px rgba(34, 211, 238, 0.3);
+}
+
+/* Imagen uniforme y centrada */
+.blog-card-img {
+    width: 100%;
+    height: 220px; /* Tamaño consistente para todas las imágenes */
+    object-fit: cover; /* Mantiene proporción sin deformar */
+    object-position: center;
+    display: block;
+}
+
+/* Contenido de la tarjeta */
+.blog-card-body {
+    padding: 1.5rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.blog-card-body h3 {
+    color: white;
+    font-size: 1.4rem;
+    margin-bottom: 0.75rem;
+}
+
+.blog-card-body p {
+    color: var(--brand-gray);
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.blog-card-date {
+    font-size: 0.9rem;
+    color: var(--brand-accent);
+    font-weight: 500;
+}
+
+/* Responsividad */
+@media (max-width: 992px) {
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+}

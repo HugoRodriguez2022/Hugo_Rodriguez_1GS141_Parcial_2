@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la página actualizado -->
+    <title>DevGames Studio | Contacto</title>
+    
+    <!-- Enlace a tu hoja de estilos CSS personalizada -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Carga de la fuente "Inter" -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Carga de iconos -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="container navbar">
+            
+            <a href="index.html" class="logo">
+                Dev<span class="logo-accent">Games</span>
+            </a>
+            
+            <!-- Navegación de Escritorio -->
+            <div class="nav-desktop">
+                <!-- 'nav-link-active' ha sido removido de "Inicio" -->
+                <a href="index.html" class="nav-link">Inicio</a> 
+                <a href="portafolio.html" class="nav-link">Portafolio</a>
+                <a href="about.html" class="nav-link">Sobre Mí</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="btn btn-primary">Contacto</a>
+            </div>
+            
+            <!-- Botón de Menú Móvil -->
+            <button id="mobile-menu-button" class="nav-mobile-button">
+                <ion-icon name="menu-outline"></ion-icon>
+            </button>
+        </nav>
+
+        <!-- Menú Móvil (Oculto por defecto) -->
+        <div id="mobile-menu" class="nav-mobile-menu">
+            <a href="index.html" class="nav-mobile-link">Inicio</a>
+            <a href="portafolio.html" class="nav-mobile-link">Portafolio</a>
+            <a href="about.html" class="nav-mobile-link">Sobre Mí</a>
+            <a href="blog.html" class="nav-mobile-link">Blog</a>
+            <a href="contact.html" class="nav-mobile-link">Contacto</a>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main>
+
+        <!-- Sección de Contacto -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-header">
+                    <h2>Contacta</h2>
+                    <p>¿Tienes un proyecto en mente ? Completa el formulario y me pondré en contacto contigo lo antes posible.</p>
+                </div>
+
+                <div class="contact-wrapper">
+                    
+                    <!-- Formulario de Contacto -->
+                    <div class="contact-form">
+                        <form action="#" method="POST" onsubmit="alert('¡Formulario enviado! (Funcionalidad de ejemplo)'); return false;">
+                            <div class="form-group">
+                                <label for="name">Nombre</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Asunto</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Mensaje</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                        </form>
+                    </div>
+
+                    <!-- Información de Contacto Adicional -->
+                    <div class="contact-info">
+                        <h3>Otras formas de conectar</h3>
+                        <p>Contactar directamente.</p>
+                        
+                        <div class="info-item">
+                            <ion-icon name="mail-outline"></ion-icon>
+                            <span>hugoarmandorc2002@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <ion-icon name="call-outline"></ion-icon>
+                            <span>+6291 4621</span>
+                        </div>
+                        
+                        <div class="info-item">
+                            <ion-icon name="location-outline"></ion-icon>
+                            <span>Panama, Panama</span>
+                        </div>
+                        
+                        <h4 class="info-social-title">Mis Redes</h4>
+                        <div class="footer-socials info-socials">
+                            <a href="#" title="GitHub"><ion-icon name="logo-github"></ion-icon></a>
+                            <a href="#" title="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+                            <a href="#" title="Twitter/X"><ion-icon name="logo-twitter"></ion-icon></a>
+                            <a href="#" title="itch.io"><ion-icon name="logo-game-controller"></ion-icon></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="main-footer">
+        <div class="container footer-container">
+            
+            <div class="footer-col">
+                <a href="index.html" class="logo logo-footer">
+                    Dev<span class="logo-accent">Games</span>
+                </a>
+                <p class="footer-copyright">&copy; 2025 DevGames. Todos los derechos reservados.</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <ul class="footer-links">
+                    <li><a href="portfolio.html">Portafolio</a></li>
+                    <li><a href="about.html">Sobre Mí</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Contacta con nosotros</h4>
+                <div class="footer-socials">
+                    <a href="#" title="GitHub"><ion-icon name="logo-github"></ion-icon></a>
+                    <a href="#" title="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#" title="Twitter/X"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#" title="itch.io"><ion-icon name="logo-game-controller"></ion-icon></a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            var menu = document.getElementById('mobile-menu');
+            var icon = this.querySelector('ion-icon');
+            
+            if (menu.classList.contains('show')) {
+                menu.classList.remove('show');
+                icon.setAttribute('name', 'menu-outline');
+            } else {
+                menu.classList.add('show');
+                icon.setAttribute('name', 'close-outline');
+            }
+        });
+    </script>
+
+</body>
+</html>

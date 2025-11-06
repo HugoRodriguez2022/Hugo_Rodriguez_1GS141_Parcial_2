@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevGames Studio | Inicio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="container navbar">
+
+            <a href="index.html" class="logo">
+                Dev<span class="logo-accent">Games</span>
+            </a>
+            
+            <div class="nav-desktop">
+                <a href="index.html" class="nav-link nav-link-active">Inicio</a>
+                <a href="portafolio.html" class="nav-link">Portafolio</a>
+                <a href="about.html" class="nav-link">Sobre Mí</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="btn btn-primary">Contacto</a>
+            </div>
+
+            <button id="mobile-menu-button" class="nav-mobile-button">
+                <ion-icon name="menu-outline"></ion-icon>
+            </button>
+        </nav>
+
+        <div id="mobile-menu" class="nav-mobile-menu">
+            <a href="index.html" class="nav-mobile-link">Inicio</a>
+            <a href="portafolio.html" class="nav-mobile-link">Portafolio</a>
+            <a href="about.html" class="nav-mobile-link">Sobre Mí</a>
+            <a href="blog.html" class="nav-mobile-link">Blog</a>
+            <a href="contact.html" class="nav-mobile-link">Contacto</a>
+        </div>
+    </header>
+    <main>
+
+        <!-- Sección Héroe -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>
+                    Creando <span class="text-accent">Mundos</span>,
+                    <br> Escribiendo <span class="text-accent">Historias</span>.
+                </h1>
+                <p>
+                    Bienvenido al estudio de desarrollo. Aquí es donde la imaginación se encuentra con el código para dar vida a experiencias de juego inolvidables.
+                </p>
+                <a href="portafolio.html" class="btn btn-primary btn-hero">
+                    Ver Proyectos
+                </a>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container about-container">
+                    
+                <!-- Imagen del Creador (Placeholder) -->
+                <div class="about-image">
+                    <img src="Imagenes/Imagen_perfil.jpg" 
+                         alt="Retrato del creador del estudio">
+                </div>
+                
+                <!-- Texto de la Reseña -->
+                <div class="about-content">
+                    <h2>Sobre el Creador</h2>
+                    <h3 class="text-accent">Hola, soy Hugo Rodríguez</h3>
+                    <p>
+                        Soy un desarrollador de software independiente apasionado por la narrativa interactiva y las mecánicas de juego innovadoras. Con experiencia en la industria, he trabajado con motores como Unity y Unreal para construir todo, desde pequeños prototipos indie hasta componentes para títulos más grandes.
+                    </p>
+                    <p>
+                        Este sitio es mi portafolio digital, un lugar para mostrar mis proyectos, compartir mi proceso de desarrollo y conectar con otros entusiastas de los videojuegos. ¡Espero que disfrutes tu visita!
+                    </p>
+                    <a href="about.html" class="link-arrow">
+                        Conoce mi historia completa &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Proyectos Destacados (Teaser) -->
+        <section class="portfolio-section">
+            <div class="container">
+                <h2 class="text-center">Proyectos Destacados</h2>
+                <div class="portfolio-grid">
+                    
+                    <a href="#" class="project-card">
+                        <img src="Imagenes/juego_puzzle.jpg" alt="Imagen del Proyecto 1" class="project-card-img">
+                        <div class="project-card-body">
+                            <h3>Nombre del Proyecto</h3>
+                            <span class="project-card-role">Rol: Programador Líder, Diseñador</span>
+                            <p>
+                                Una breve descripción de este increíble juego de plataformas y puzzles.
+                            </p>
+                        </div>
+                    </a>
+                    
+                    <a href="#" class="project-card">
+                        <img src="Imagenes/juego_espacial.jpg" alt="Imagen del Proyecto 2" class="project-card-img">
+                        <div class="project-card-body">
+                            <h3>Aventura Espacial</h3>
+                            <span class="project-card-role">Rol: Artista Técnico, Programador</span>
+                            <p>
+                                Un "roguelite" de disparos en el espacio con generación procedural de niveles.
+                            </p>
+                        </div>
+                    </a>
+                    <a href="#" class="project-card">
+                        <img src="Imagenes/juego_rpg.png" alt="Imagen del Proyecto 3" class="project-card-img">
+                        <div class="project-card-body">
+                            <h3>Crónicas del Gremio</h3>
+                            <span class="project-card-role">Rol: Desarrollador Solitario</span>
+                            <p>
+                                Un RPG táctico por turnos inspirado en los clásicos de los 90.
+                            </p>
+                        </div>
+                    </a>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <a href="index.html" class="logo logo-footer">
+                    Dev<span class="logo-accent">Games</span>
+                </a>
+                <p class="footer-copyright">&copy; 2025 DevGames. Todos los derechos reservados.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <ul class="footer-links">
+                    <li><a href="portfolio.html">Portafolio</a></li>
+                    <li><a href="about.html">Sobre Mí</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contacta con nosotros</h4>
+                <div class="footer-socials">
+                    <a href="#" title="GitHub">
+                        <ion-icon name="logo-github"></ion-icon>
+                    </a>
+                    <a href="#" title="LinkedIn">
+                        <ion-icon name="logo-linkedin"></ion-icon>
+                    </a>
+                    <a href="#" title="Twitter/X">
+                        <ion-icon name="logo-twitter"></ion-icon>
+                    </a>
+                    <a href="#" title="itch.io">
+                        <ion-icon name="logo-game-controller"></ion-icon>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            var menu = document.getElementById('mobile-menu');
+            var icon = this.querySelector('ion-icon');
+
+            if (menu.classList.contains('show')) {
+                menu.classList.remove('show');
+                icon.setAttribute('name', 'menu-outline');
+            } else {
+                menu.classList.add('show');
+                icon.setAttribute('name', 'close-outline');
+            }
+        });
+    </script>
+
+</body>
+</html>
